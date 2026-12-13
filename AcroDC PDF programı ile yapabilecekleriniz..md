@@ -1,4 +1,4 @@
-Programda Yapılabilen İşlemler:
+Programda Yapılabilen İşlemler (Windows İçin):
 
 PDF açar (Ctrl+O), şifreli PDF'lerde şifre sorar.
 Ana sayfada son açılan dosyaları gösterir (Ctrl+H).
