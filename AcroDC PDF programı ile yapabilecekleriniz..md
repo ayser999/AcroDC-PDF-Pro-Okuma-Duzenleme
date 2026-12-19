@@ -65,7 +65,7 @@ Diğer
 
 Ekran görüntüsü alır (F12), görünen sayfa alanını masaüstüne kaydeder.
 Klavye kısayolları listesi (F1).
-Başlıkta ve sağ altta sürüm numarası görünür (şu an V27).
+Başlıkta ve sağ altta sürüm numarası görünür (şu an V28).
 
 Kurulum
 
