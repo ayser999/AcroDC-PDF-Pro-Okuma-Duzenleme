@@ -1,12 +1,22 @@
-# AcroDC – PDF Düzenleme Programı
-
-AcroDC ile PDF belgelerinizi kolayca açabilir, düzenleyebilir ve yönetebilirsiniz.
-
-- **PDF düzenleme:** Metin, tablo, resim ve çizim ekleme veya düzenleme.
-- **Sayfa işlemleri:** Sayfa ekleme, silme, döndürme, sıralama ve birleştirme.
-- **Dosya dönüştürme:** Word, Excel, PowerPoint, resim ve metin dosyalarını PDF'ye dönüştürme.
-- **Gelişmiş araçlar:** OCR ile taranmış belgeleri tanıma, filigran kaldırma, PDF sıkıştırma ve QR kod okuma.
-- **Dışa aktarma:** PDF, Word ve resim olarak kaydetme ve yazdırma.
-- **Sesli okuma:** Belgeleri Türkçe seslerle çevrimiçi veya çevrimdışı dinleme.
-
-**AcroDC – Belgelerinizi kolayca düzenleyin, birleştirin ve yönetin.**
+AcroDC V68 – Kısa proje özeti
+Programın yaptıkları:
+- PDF açma, görüntüleme, yazdırma ve kaydetme.
+- PDF birleştirme, sayfa sıralama, ekleme, silme ve döndürme.
+- Metin ve resim düzenleme.
+- OCR ile taranmış belgelerdeki yazıları tanıma.
+- Boyama, şekil çizme ve işaretleme.
+- Filigran kaldırma ve PDF sıkıştırma.
+- QR kod okuma.
+- Sesli okuma, duraklatma ve devam ettirme.
+- Geri alma ve işlem güvenliği.
+- Son açılan PDF'leri listeleme.
+- Fareyle üzerine gelindiğinde işaretleme gerektirmeden büyük ön izleme gösterme.
+Nasıl yapıldı?
+- Python: Ana programlama dili.
+- PySide6: Türkçe arayüz, menüler ve pencereler.
+- PyMuPDF: PDF görüntüleme ve düzenleme.
+- Tesseract: OCR işlemleri.
+- PyInstaller: Windows çalıştırılabilir dosyası oluşturma.
+- BAT + PowerShell: Tek dosyalı, yönetici izinli kurulum.
+- Base64: Kaynakların ve yardımcı dosyaların BAT içine gömülmesi.
+Kurulum mantığı: Tek bir .bat dosyasına çift tıklanır; gerekli bileşenler hazırlanır, program kurulur ve sürüm güncellenir.
